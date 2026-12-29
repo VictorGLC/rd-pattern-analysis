@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.log
+
+# Generated artifacts
+results/
+
+# Keep only the supervised dataset archive
+*.zip
+!data/dataset_final.zip
